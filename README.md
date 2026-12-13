@@ -13,6 +13,7 @@ A lightweight [SuperBLT](https://superblt.znix.xyz/) mod for **PAYDAY 2 (64-bit)
 - No permanent edits to `tweak_data`, so the in-game weapon stats screen stays unchanged.
 - The range is only extended while a real melee swing is resolved, so other game systems keep vanilla behaviour.
 - Wraps the original game function instead of replacing it, which keeps it compatible with other mods.
+<img width="993" height="723" alt="image" src="https://github.com/user-attachments/assets/60587325-26f4-4bee-94fb-f467db860992" />
 
 ## Requirements
 
