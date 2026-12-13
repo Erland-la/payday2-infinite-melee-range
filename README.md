@@ -61,6 +61,3 @@ This is an unofficial fan-made mod, not affiliated with Overkill or Starbreeze. 
 
 [MIT](LICENSE)
 
-## Author
-
-YOUR_NICK
